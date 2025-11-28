@@ -1,0 +1,215 @@
+// Mock data for tourist blog
+export const articles = [
+  {
+    id: 1,
+    title: "Get to your dream destinations with expert guides",
+    excerpt: "Discover the world's most breathtaking locations with our comprehensive travel guides and insider tips from seasoned explorers.",
+    category: "Travel",
+    image: "https://images.unsplash.com/photo-1554366347-897a5113f6ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnN8ZW58MHx8fHwxNzY0MzM3OTExfDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-15",
+    readTime: "8 min read",
+    author: "Sarah Johnson",
+    rating: 4.8,
+    featured: true,
+    content: "Embark on an unforgettable journey to some of the world's most spectacular destinations. From pristine beaches to majestic mountains, discover hidden gems and popular hotspots that will make your travel dreams come true. Our expert guides provide insider knowledge on the best times to visit, local customs, and must-see attractions that you won't find in typical guidebooks."
+  },
+  {
+    id: 2,
+    title: "Exploring the Streets of New York: A Cultural Journey",
+    excerpt: "Experience the vibrant energy of NYC through its iconic landmarks, diverse neighborhoods, and rich cultural heritage.",
+    category: "Destinations",
+    image: "https://images.unsplash.com/photo-1605130284535-11dd9eedc58a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnN8ZW58MHx8fHwxNzY0MzM3OTExfDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-12",
+    readTime: "6 min read",
+    author: "Michael Chen",
+    rating: 4.9,
+    featured: false,
+    content: "New York City is more than just skyscrapers and yellow cabs. Dive deep into the heart of the Big Apple and discover neighborhoods that pulse with unique character, from the artistic streets of Brooklyn to the historic charm of Greenwich Village."
+  },
+  {
+    id: 3,
+    title: "Venice Unveiled: Romance in the Floating City",
+    excerpt: "Navigate the enchanting canals and discover the timeless beauty of Venice, where every corner tells a story.",
+    category: "Destinations",
+    image: "https://images.unsplash.com/photo-1551279076-6887dee32c7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnN8ZW58MHx8fHwxNzY0MzM3OTExfDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-10",
+    readTime: "7 min read",
+    author: "Isabella Rossi",
+    rating: 4.7,
+    featured: false,
+    content: "Venice is a city that defies logic and captivates the heart. Built on water, this architectural marvel offers a unique blend of history, art, and romance that you won't find anywhere else in the world."
+  },
+  {
+    id: 4,
+    title: "Coastal Adventures: Discovering Hidden Beaches",
+    excerpt: "Escape to secluded shores and pristine coastlines that offer tranquility away from crowded tourist spots.",
+    category: "Adventure",
+    image: "https://images.unsplash.com/photo-1594661745200-810105bcf054?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHw0fHx0cmF2ZWwlMjBkZXN0aW5hdGlvbnN8ZW58MHx8fHwxNzY0MzM3OTExfDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-08",
+    readTime: "5 min read",
+    author: "David Martinez",
+    rating: 4.6,
+    featured: false,
+    content: "Find your own slice of paradise along the world's most beautiful and undiscovered coastlines. These hidden beaches offer crystal-clear waters, soft sand, and the peace you've been craving."
+  },
+  {
+    id: 5,
+    title: "Mountain Majesty: Trekking Through New Zealand",
+    excerpt: "Journey through dramatic landscapes where mountains meet the sky in one of Earth's most spectacular settings.",
+    category: "Adventure",
+    image: "https://images.unsplash.com/photo-1597367624241-071ab9d6b9e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxzY2VuaWN8ZW58MHx8fHwxNzY0MzM3OTE2fDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-05",
+    readTime: "10 min read",
+    author: "Emma Wilson",
+    rating: 4.9,
+    featured: false,
+    content: "New Zealand's landscapes are nothing short of breathtaking. From the Southern Alps to volcanic peaks, every trail offers views that will leave you speechless and memories that will last a lifetime."
+  },
+  {
+    id: 6,
+    title: "Alaska's Wild Beauty: A Nature Lover's Paradise",
+    excerpt: "Witness untamed wilderness, abundant wildlife, and landscapes that showcase nature at its most powerful.",
+    category: "Nature",
+    image: "https://images.unsplash.com/photo-1576594318754-ea902eb98133?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxzY2VuaWN8ZW58MHx8fHwxNzY0MzM3OTE2fDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-03",
+    readTime: "9 min read",
+    author: "James Anderson",
+    rating: 4.8,
+    featured: false,
+    content: "Alaska is where adventure meets serenity. Experience the raw beauty of glaciers, witness bears in their natural habitat, and stand beneath the dancing northern lights in America's last frontier."
+  },
+  {
+    id: 7,
+    title: "Golden Hour Magic: Photography in the Rockies",
+    excerpt: "Capture stunning moments as sunlight paints the Rocky Mountains in shades of gold and amber.",
+    category: "Photography",
+    image: "https://images.unsplash.com/photo-1594329852649-012d9528deda?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxzY2VuaWN8ZW58MHx8fHwxNzY0MzM3OTE2fDA&ixlib=rb-4.1.0&q=85",
+    date: "2024-01-01",
+    readTime: "6 min read",
+    author: "Olivia Parker",
+    rating: 4.7,
+    featured: false,
+    content: "The Rocky Mountains offer photographers endless opportunities to capture nature's grandeur. Learn the best spots, optimal times, and techniques to create stunning landscape photographs."
+  },
+  {
+    id: 8,
+    title: "Autumn Adventures: Fall Foliage Road Trips",
+    excerpt: "Experience the spectacular transformation of landscapes as autumn paints them in brilliant hues.",
+    category: "Road Trips",
+    image: "https://images.unsplash.com/photo-1571931264778-8ca45c9bb16d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHxzY2VuaWN8ZW58MHx8fHwxNzY0MzM3OTE2fDA&ixlib=rb-4.1.0&q=85",
+    date: "2023-12-28",
+    readTime: "7 min read",
+    author: "Robert Taylor",
+    rating: 4.6,
+    featured: false,
+    content: "There's something magical about driving through forests ablaze with autumn colors. Discover the best scenic routes, charming towns, and perfect viewpoints for your fall road trip adventure."
+  },
+  {
+    id: 9,
+    title: "Garden Escapes: World's Most Beautiful Botanical Gardens",
+    excerpt: "Stroll through meticulously curated landscapes that showcase nature's artistry and horticultural excellence.",
+    category: "Nature",
+    image: "https://images.pexels.com/photos/158063/bellingrath-gardens-alabama-landscape-scenic-158063.jpeg",
+    date: "2023-12-25",
+    readTime: "5 min read",
+    author: "Sophia Green",
+    rating: 4.5,
+    featured: false,
+    content: "Botanical gardens offer peaceful retreats filled with rare plants, stunning floral displays, and architectural beauty. Explore the world's most magnificent gardens that blend nature and design."
+  },
+  {
+    id: 10,
+    title: "Historic Krakow: Walking Through Medieval Splendor",
+    excerpt: "Step back in time in one of Europe's most well-preserved medieval cities, rich in history and culture.",
+    category: "Culture",
+    image: "https://images.unsplash.com/photo-1519922639192-e73293ca430e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHx0b3VyaXNtfGVufDB8fHx8MTc2NDIzMzQzNnww&ixlib=rb-4.1.0&q=85",
+    date: "2023-12-22",
+    readTime: "8 min read",
+    author: "Tomasz Kowalski",
+    rating: 4.8,
+    featured: false,
+    content: "Krakow's old town is a UNESCO World Heritage site that transports visitors to a bygone era. Explore gothic churches, the royal castle, and vibrant market squares that have stood for centuries."
+  },
+  {
+    id: 11,
+    title: "Rio's Vista Points: Breathtaking City Panoramas",
+    excerpt: "Discover the best vantage points to witness Rio de Janeiro's stunning blend of mountains, beaches, and urban landscape.",
+    category: "Destinations",
+    image: "https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHx0b3VyaXNtfGVufDB8fHx8MTc2NDIzMzQzNnww&ixlib=rb-4.1.0&q=85",
+    date: "2023-12-20",
+    readTime: "6 min read",
+    author: "Carlos Silva",
+    rating: 4.9,
+    featured: false,
+    content: "From Sugarloaf Mountain to Christ the Redeemer, Rio offers some of the world's most spectacular city views. Learn where to go and when for the most unforgettable panoramas."
+  },
+  {
+    id: 12,
+    title: "Thailand's Limestone Wonders: Kayaking Through Paradise",
+    excerpt: "Paddle through emerald waters surrounded by towering karst formations in one of Southeast Asia's natural wonders.",
+    category: "Adventure",
+    image: "https://images.unsplash.com/photo-1609137144813-7d9921338f24?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHx0b3VyaXNtfGVufDB8fHx8MTc2NDIzMzQzNnww&ixlib=rb-4.1.0&q=85",
+    date: "2023-12-18",
+    readTime: "7 min read",
+    author: "Mei Wong",
+    rating: 4.8,
+    featured: false,
+    content: "Phang Nga Bay and Krabi's limestone cliffs create a surreal landscape perfect for adventure seekers. Experience the thrill of kayaking through caves and hidden lagoons in this tropical paradise."
+  },
+  {
+    id: 13,
+    title: "Maldives Luxury: Overwater Villa Experience",
+    excerpt: "Indulge in ultimate relaxation at exclusive overwater resorts where turquoise lagoons are your backyard.",
+    category: "Luxury",
+    image: "https://images.unsplash.com/photo-1619120238346-978e07731e77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHw0fHx0b3VyaXNtfGVufDB8fHx8MTc2NDIzMzQzNnww&ixlib=rb-4.1.0&q=85",
+    date: "2023-12-15",
+    readTime: "6 min read",
+    author: "Amanda Roberts",
+    rating: 4.9,
+    featured: false,
+    content: "Experience the pinnacle of tropical luxury in the Maldives, where pristine beaches, crystal-clear waters, and world-class resorts create an unforgettable escape from everyday life."
+  },
+  {
+    id: 14,
+    title: "Tropical Island Hopping: Caribbean Adventure Guide",
+    excerpt: "Navigate the Caribbean's most beautiful islands, each offering unique charms and unforgettable experiences.",
+    category: "Travel",
+    image: "https://images.pexels.com/photos/1268855/pexels-photo-1268855.jpeg",
+    date: "2023-12-12",
+    readTime: "9 min read",
+    author: "Marcus Thompson",
+    rating: 4.7,
+    featured: false,
+    content: "The Caribbean is a tapestry of diverse islands, each with its own character, culture, and natural beauty. Plan your perfect island-hopping adventure with our comprehensive guide."
+  },
+  {
+    id: 15,
+    title: "Southern Gardens: Exploring Alabama's Floral Treasures",
+    excerpt: "Discover the enchanting beauty of Southern botanical gardens where magnolias bloom and azaleas create colorful canopies.",
+    category: "Nature",
+    image: "https://images.pexels.com/photos/158028/bellingrath-gardens-alabama-landscape-scenic-158028.jpeg",
+    date: "2023-12-10",
+    readTime: "5 min read",
+    author: "Mary Johnson",
+    rating: 4.6,
+    featured: false,
+    content: "Southern gardens showcase the region's natural beauty through meticulously maintained landscapes. Visit during spring to witness the spectacular azalea blooms and experience Southern horticultural heritage."
+  }
+];
+
+export const categories = [
+  { name: "All", count: 466 },
+  { name: "Travel", count: 124 },
+  { name: "Destinations", count: 98 },
+  { name: "Adventure", count: 87 },
+  { name: "Culture", count: 56 },
+  { name: "Nature", count: 45 },
+  { name: "Luxury", count: 34 },
+  { name: "Road Trips", count: 22 }
+];
+
+export const stats = {
+  articles: 466,
+  radio: 8,
+  podcasts: 46
+};
